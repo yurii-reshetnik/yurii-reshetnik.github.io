@@ -39,3 +39,30 @@ HTML містить title, description, robots, Open Graph та JSON-LD Person/P
 
 ## Дизайн Refined Executive
 Графітово-синя палітра, адаптивна Bento Grid, двомовна навігація. Оригінальні відеопрев’ю завантажуються з YouTube; при недоступності використовуються текстові картки. Фото збережене без зміни файла, на головній сторінці застосовується адаптивне кадрування.
+
+## Локальні матеріали ЧНУ
+Додано шість автономних сторінок українською та англійською. Вони містять власні короткі виклади та посилання на оригінальні джерела. У публічний пакет не включені фотографії з ЧНУ, повні статті або оригінальні PDF.
+
+## Силабуси — локальні PDF
+Два авторські силабуси опубліковано з дозволу автора у первинному форматі, без зміни байтів. Посилання на ЧНУ містяться внизу відповідних сторінок. Інші матеріали ЧНУ представлені самостійними викладами; приватні оригінали не завантажуйте до публічного репозиторію.
+
+## Версія 18
+Сторінки університетських матеріалів містять самостійні виклади, фактографічні витяги та коротку цитату з посиланням. Повні оригінали чужих статей, фотографії та документи приватного архіву до публічної версії не включено.
+
+
+## v20 — Біографія / Biography
+- Офіційні територіальні герби: [Кіровоградської області](https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Kirovohrad_Oblast.svg) (public domain, official symbol), [малий герб Одеси](https://commons.wikimedia.org/wiki/File:Arms_of_Odesa.svg) (CC0). Локальні PNG-копії.
+- Решта піктограм і умовних знаків нагород — декоративні ілюстрації, а не фотографії чи точні відтворення офіційних нагород або логотипів установ.
+
+
+## v21 — Award reference thumbnails
+- George: [OCU design](https://commons.wikimedia.org/wiki/File:Order_of_Saint_Great-Martyr_George_(OCU)_diagram.png), marked public domain on Wikimedia Commons.
+- Volodymyr: [II/III degree image](https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D0%B4%D0%B5%D0%BD_%D0%86%D0%86_%D1%82%D0%B0_%D0%86%D0%86%D0%86_%D1%81%D1%82%D1%83%D0%BF%D0%B5%D0%BD%D1%8F.jpg), author Timosh2011, CC BY-SA 4.0; unmodified original file.
+- Both are reference designs, not photographs of the author's own awards; exact versions are unconfirmed.
+- Marine Corps and Patriot of Ukraine: illustrative symbols pending confirmation of specific badges. Research reference: https://emblem.navy.com.ua/marine-infantry/ and https://violity.com/en/119706357-vidznaka-patr-ot-ukra-ni (not confirmed matches; no third-party auction photos reproduced).
+
+
+## v22 — Institution logos in biography
+- ЧНУ: [офіційний сайт університету](https://chmnu.edu.ua/), [оригінальний файл герба](https://chmnu.edu.ua/wp-content/themes/chdutheme1/logo3.png). Окрему відкриту ліцензію на герб не знайдено.
+- ПриватБанк: [офіційний розділ фірмового стилю](https://design.privatbank.ua/public-materials/logos), [малий знак](https://design.privatbank.ua/build/images/pb-small-logo.png).
+- Обидва файли збережено без змін. Знаки використовуються лише для ідентифікації установ у біографії та не означають їхнього схвалення чи адміністрування персонального сайту; права на символіку належать відповідним правовласникам.

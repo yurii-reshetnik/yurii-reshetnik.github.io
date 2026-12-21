@@ -76,3 +76,63 @@ footer{background:var(--canvas)}.foot{position:relative;display:flex;align-items
 @media(max-width:600px){.container,.header-inner{padding-inline:17px}.header-inner::after,.foot::before{left:17px;right:17px}.header-inner{gap:10px 12px}.brand{font-size:.83rem;gap:8px}.brandmark{font-size:1.3rem}.header-contact{font-size:.73rem;padding:8px 10px}.language{font-size:.72rem}.header-inner nav{gap:5px 15px;font-size:.77rem}.hero{grid-template-columns:1fr;gap:12px;margin-top:16px;min-height:0}.hero-copy{padding:25px 24px;min-height:330px}.hero h1{font-size:clamp(3.1rem,10.5vw,4.1rem);margin:13px 0 17px}.role{font-size:1rem}.portrait{min-height:0;width:100%;aspect-ratio:1.12}.portrait-frame img{object-position:center 76%}.portrait figcaption{left:17px;bottom:14px}.home-focus,.media-home{margin-top:24px}.section-heading{gap:9px}.home-bento{grid-template-columns:1fr;grid-template-rows:auto;gap:10px}.focus-0,.stats{grid-column:auto}.focus-0{min-height:0}.focus-card{padding:17px 18px}.focus-card h3,.focus-0 h3{font-size:1.53rem}.focus-card p{font-size:.87rem}.stats{gap:8px;padding:13px 10px}.stats>div+div{padding-left:8px}.stats strong{font-size:1.4rem}.stats span{font-size:.69rem}.section{padding:24px 0}.home-focus,.media-home{padding:0}.section h2,.contact h2{font-size:1.45rem}.section-heading .source{font-size:.79rem}.video-grid,.featured-grid,.video-grid:not(.featured-grid){grid-template-columns:1fr;gap:13px}.video-trigger,.featured-grid .video-trigger{aspect-ratio:16/9;height:auto}.thumb-fallback strong{font-size:1.5rem}.contact{grid-template-columns:1fr;padding:20px;gap:15px;margin:25px 0 30px}.contact .button{justify-self:start}.foot{flex-direction:column;align-items:flex-start;gap:11px;padding:18px 17px 24px}.page-title{padding:26px 20px;margin:17px 0 22px}.page-title h1{font-size:2.45rem}.page-title p{font-size:1rem}.timeline li{grid-template-columns:1fr;gap:8px;padding:17px}.timeline time{font-size:1.35rem}.interest-list{grid-template-columns:1fr}.materials article{align-items:flex-start;flex-direction:column;gap:10px;padding:16px}.materials .source{margin:0}.card{padding:18px}.gallery-toolbar{gap:9px}.video-filters button{font-size:.76rem;padding:8px 10px}.gallery-count{font-size:.78rem}}
 @media(max-width:359px){.header-contact{padding:7px 8px;font-size:.68rem}.container,.header-inner{padding-inline:13px}.hero-copy{padding:20px}.hero h1{font-size:2.95rem}.stats span{font-size:.64rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Local academic summaries */
+.chnu-links{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}.chnu-links .source{margin-top:8px}.chnu-local{font-weight:700}.chnu-date{font-size:.85rem;color:var(--accent);margin:20px 0 4px}.chnu-detail{max-width:900px;padding:clamp(18px,4vw,32px)}.chnu-note{margin:22px 0;opacity:.84}.chnu-detail .button{display:inline-block}.materials .chnu-links{flex-shrink:0;max-width:100%}@media(max-width:760px){.chnu-links{gap:8px 14px}.materials .chnu-links{width:100%}}
+
+/* Offline syllabuses */
+.pdf-actions{display:flex;align-items:center;flex-wrap:wrap;gap:18px}.syllabus-pdf{display:block;width:100%;height:85vh;min-height:480px;border:1px solid rgba(255,255,255,.15);border-radius:12px;background:white}.chnu-origin p{margin-bottom:10px}.chnu-origin{font-size:.92rem}@media(max-width:760px){.syllabus-pdf{height:64vh;min-height:320px}.pdf-actions{gap:12px}}
+
+/* Source evidence summaries */
+.evidence-paper{background:#f5f7fa;color:#1b2937;border:1px solid #e2e7ee;border-radius:14px;padding:clamp(20px,4vw,38px);max-width:100%;overflow-wrap:anywhere}.evidence-source{position:static;background:transparent;border:0;padding:0;display:block;margin:0 0 24px}.evidence-source strong{font-size:1.15rem;display:block;color:#1b2937}.evidence-source p{margin:6px 0 0;color:#526272;font-size:.9rem}.evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:0}.evidence-row{border-top:1px solid #d9e1e9;padding:14px 0}.evidence-row dt{font-size:.78rem;color:#536577;margin:0 0 4px}.evidence-row dd{font-weight:650;color:#152333;margin:0;line-height:1.55}.evidence-quote{margin:18px 0 0}.evidence-quote figcaption{font-size:.82rem;color:#536577;margin-bottom:8px}.evidence-quote blockquote{margin:0;border-left:4px solid #357bad;border-radius:7px;background:#dceaf8;color:#1a2d40;padding:14px 18px;font-weight:700;line-height:1.65}.chnu-origin a{display:inline-block}@media(max-width:760px){.evidence-grid{grid-template-columns:1fr}.evidence-source{margin-bottom:14px}}
+
+/* Award groups */
+.award-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.award-card h3{margin-bottom:12px}.award-card ul{padding-left:1.1em;margin:0;line-height:1.65}.award-card li+li{margin-top:8px}.award-card:last-child{grid-column:1/-1}.award-card:last-child ul{columns:2;column-gap:36px}.award-card li{break-inside:avoid}.award-note{margin-top:16px}@media(max-width:760px){.award-grid{grid-template-columns:1fr}.award-card:last-child ul{columns:1}}
+
+
+/* v20 — local heraldic assets and restrained illustrative markers */
+.timeline li{grid-template-columns:155px minmax(0,1fr) 82px;align-items:center}
+.timeline li>time,.timeline li>div{align-self:start}
+.milestone-mark{width:60px;height:60px;display:grid;place-items:center;justify-self:end;border-radius:15px;background:#202d39;border:1px solid #3a4a58;color:#a9c4dc;font:600 29px/1 system-ui,sans-serif;letter-spacing:-.03em;flex:none}
+.milestone-mark.crest{background:transparent;border:0;width:72px;height:76px}
+.milestone-mark.crest img{display:block;max-width:100%;width:62px;height:68px;object-fit:contain;filter:drop-shadow(0 2px 4px #0005)}
+.milestone-mark.bank{color:#9acda8;background:#20352f;border-color:#3b5548}
+.milestone-mark.energy{color:#e5bf80;background:#302d27;border-color:#514735;font-size:35px}
+.milestone-mark.honor,.milestone-mark.academic-honor{color:#e8cd91;background:#302d27;border-color:#514735}
+.milestone-mark.university,.milestone-mark.academic-honor{font-size:12px;letter-spacing:.025em;font-weight:800}
+.award-card ul{padding:0;list-style:none}
+.award-card li{display:flex;align-items:flex-start;gap:12px}
+.award-card li+li{margin-top:10px}
+.award-card:last-child ul{columns:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 36px}
+.award-card:last-child li{margin:0}
+.award-icon{--medal:#b5cce1;--ribbon:#597a9b;display:inline-grid;place-items:end center;position:relative;width:24px;height:29px;flex:0 0 24px;margin-top:0}
+.award-icon:before{content:'';position:absolute;top:0;left:6px;width:12px;height:15px;background:var(--ribbon);clip-path:polygon(0 0,100% 0,72% 100%,28% 100%)}
+.award-icon>span{position:relative;width:19px;height:19px;border-radius:50%;background:var(--medal);border:1px solid #ffffff52;box-shadow:0 0 0 2px #111820;display:grid;place-items:center;color:#23303b;font-size:12px;line-height:1;font-weight:800}
+.award-icon.gold{--medal:#d5bc83;--ribbon:#9e7b44}
+.award-icon.silver{--medal:#bccbd8;--ribbon:#788b9d}
+.award-icon.blue{--medal:#a5c6df;--ribbon:#426b94}
+.award-icon.certificate:before{display:none}
+.award-icon.certificate>span{border-radius:4px;height:22px;margin-bottom:3px;background:#b9cbd9}
+@media(max-width:760px){.award-card:last-child ul{grid-template-columns:1fr;gap:12px}.milestone-mark{width:52px;height:52px}.timeline li{grid-template-columns:120px minmax(0,1fr) 58px;gap:14px}.milestone-mark.crest{width:58px;height:62px}.milestone-mark.crest img{width:54px;height:60px}}
+@media(max-width:600px){.timeline li{grid-template-columns:minmax(0,1fr) 48px;gap:7px 12px;align-items:start}.timeline li>time{grid-column:1;grid-row:1}.timeline li>div{grid-column:1;grid-row:2}.milestone-mark{grid-column:2;grid-row:1/3;width:46px;height:46px;align-self:center;font-size:23px}.milestone-mark.crest{width:46px;height:55px}.milestone-mark.crest img{width:46px;height:55px}.milestone-mark.university,.milestone-mark.academic-honor{font-size:10px}.milestone-mark.energy{font-size:29px}.award-card li{gap:10px}}
+
+/* v21 — compact award thumbnails and visibly identified reference designs */
+.award-card:last-child li{min-height:46px;align-items:center;gap:13px}
+.award-figure,.award-symbol{width:46px;height:48px;flex:0 0 46px;display:grid;place-items:center;border-radius:8px;background:#202d39;border:1px solid #374857;text-decoration:none}
+.award-figure img{display:block;width:40px;height:40px;object-fit:contain;border-radius:3px}
+.award-figure:hover,.award-figure:focus-visible{border-color:#a4c9e3;background:#2b3d4b;outline-offset:2px}
+.award-symbol>span{font:600 26px/1 system-ui,sans-serif;color:#b7cde0}
+.award-symbol.naval>span{color:#b3d0eb}.award-symbol.patriot>span{color:#e1c784}.award-symbol.memorial>span{color:#c4cdd5}
+.award-description{min-width:0;line-height:1.45}
+.award-reference{display:block;font-size:.72rem;margin-top:3px;color:#a8bacd}.award-reference a{color:inherit;text-decoration:none}.award-reference a:hover{text-decoration:underline}
+.award-credits{margin-top:18px;color:#a8bacd;font-size:.76rem;line-height:1.6}.award-credits summary{cursor:pointer;display:list-item}.award-credits p{margin:8px 0 0;max-width:100%;font-size:inherit}.award-credits a{color:#c4d7e9}
+@media(max-width:600px){.award-figure,.award-symbol{width:42px;height:44px;flex-basis:42px}.award-figure img{width:36px;height:36px}.award-card:last-child li{gap:10px}}
+
+/* v22 — original institution marks, used only for biographical identification */
+.milestone-mark.institution-brand{width:64px;height:64px;background:#202d39;border:1px solid #3a4a58;display:grid;place-items:center}
+.milestone-mark.institution-brand img{display:block;width:50px;height:50px;object-fit:contain}
+.milestone-mark.bank-brand{background:#20352f;border-color:#3b5548}
+.milestone-mark.bank-brand img{width:35px;height:35px}
+.milestone-mark.honor-brand{background:#302d27;border-color:#77653f}
+@media(max-width:760px){.milestone-mark.institution-brand{width:54px;height:54px}.milestone-mark.institution-brand img{width:43px;height:43px}.milestone-mark.bank-brand img{width:33px;height:34px}}
+@media(max-width:600px){.milestone-mark.institution-brand{width:46px;height:46px}.milestone-mark.institution-brand img{width:36px;height:36px}.milestone-mark.bank-brand img{width:30px;height:31px}}

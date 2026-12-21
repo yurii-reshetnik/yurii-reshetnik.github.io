@@ -1,7 +1,7 @@
 const fs=require('node:fs'),path=require('node:path');
 const base=process.argv[2]?.replace(/\/$/,'');
 if(!base||!/^https:\/\/[^\s<>"]+$/.test(base))throw new Error('Usage: node configure-seo.cjs https://YOUR-USERNAME.github.io');
-const root=__dirname, pages=['index.html','biography.html','academic.html','professional.html','sources.html','media.html'];
+const root=__dirname, pages=['index.html','biography.html','academic.html','professional.html','sources.html','media.html','chnu-profile.html','chnu-lecture.html','chnu-internship.html','chnu-fintech.html','chnu-digital-finance.html','chnu-education-program.html','defep.html','uman.html','nuk-council.html','nuk-lecture.html','odesa.html'];
 const url=(en,page)=>base+'/'+(en?'en/':'')+(page==='index.html'?'':page);
 const list=[];
 for(const en of [false,true])for(const page of pages){
